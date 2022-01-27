@@ -24,7 +24,8 @@ I have written the following in readme file.
 This Repo consits of coursework of CSEE5590/CS490: Web and Mobile Programming ICPs of Spring 2021 Sememster.
 
 In this we have created a public repository, Web-Mobile-Programming. Added the screenshots of repository creation to the documentation folder. Created an index.html file and placed it in the source folder.
-https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img5.png?raw=true
+![ss5](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img5.png?raw=true)
+
 ### 6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
 Please refer wiki page.[https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/wiki/ICP1/_edit](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/wiki/ICP1/_edit)
 
