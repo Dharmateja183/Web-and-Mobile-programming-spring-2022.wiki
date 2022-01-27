@@ -13,3 +13,28 @@ I do have a Github account. I have created a repository for the ICP's and clonin
 ![ss2](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img2.png?raw=true)
 ### 3.Take screenshots of a repository creation and put them in the documentation folder in the local repository and sync it to the remote repository
 below is the screenshot for repository creation and i kept it in the documentation folder in my local repository.
+![ss3](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img3.png?raw=true)
+### 4.Create an HTML document named "index.html" and place it in the source folder
+I have created the index.html file and placed it in the source folder.
+https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img4.png?raw=true
+### 5.Write about your repository in README.md file
+I have written the following in readme file.
+
+This Repo consits of coursework of CSEE5590/CS490: Web and Mobile Programming ICPs of Spring 2021 Sememster.
+
+In this we have created a public repository, Web-Mobile-Programming. Added the screenshots of repository creation to the documentation folder. Created an index.html file and placed it in the source folder.
+https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img5.png?raw=true
+### 6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
+Please refer wiki page.[https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/wiki/ICP1/_edit](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/wiki/ICP1/_edit)
+
+### 7.Create a branch for your repo and make a pull request
+I have created a create text_file for my repo and made a pull request.
+
+### 8.Create an issue and describe your pull request
+I have created an issue and made a pull request to merge with the create text_file file and closed the issue.
+
+### 9.Sync both local repositories with the source and documentation folders with the remote repository.
+Local repository is up to date with remote repository as we can see both the repositories having same.
+
+10.Fork any existing repository (Ex: [https://github.com/angular/angular](https://github.com/angular/angular))
+I have forked an existing repository mentioned above.
