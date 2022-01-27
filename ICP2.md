@@ -5,7 +5,7 @@ The main objective of this ICP is to understand the basics of HTML(Hypertext mar
 ## Assignment:
 The tasks given under this ICP are divided into HTML task and CSS task.
 
-## Task 1: HTML
+## Task : HTML
 Create an HTML document named "index.html".
 
 As there are three tasks I have created 3 task folders with tasks name and I have created an index.html file in Index Task.
