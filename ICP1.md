@@ -43,6 +43,3 @@ I have created an issue and made a pull request to merge with the create text_fi
 ### 9.Sync both local repositories with the source and documentation folders with the remote repository.
 Local repository is up to date with remote repository as we can see both the repositories having same.
 ![ss11](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img11.png)
-
-10.Fork any existing repository (Ex: [https://github.com/angular/angular](https://github.com/angular/angular))
-I have forked an existing repository mentioned above.
