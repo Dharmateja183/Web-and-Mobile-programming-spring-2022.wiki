@@ -31,12 +31,18 @@ Please refer wiki page.[https://github.com/Dharmateja183/Web-and-Mobile-programm
 
 ### 7.Create a branch for your repo and make a pull request
 I have created a create text_file for my repo and made a pull request.
+![ss7](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img6.png)
 
 ### 8.Create an issue and describe your pull request
 I have created an issue and made a pull request to merge with the create text_file file and closed the issue.
+![ss7](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img7.png)
+![ss8](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img8.png)
+![ss9](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img9.png)
+![ss11](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img10.png?raw=true)
 
 ### 9.Sync both local repositories with the source and documentation folders with the remote repository.
 Local repository is up to date with remote repository as we can see both the repositories having same.
+![ss11](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP1/index/images/img11.png)
 
 10.Fork any existing repository (Ex: [https://github.com/angular/angular](https://github.com/angular/angular))
 I have forked an existing repository mentioned above.
