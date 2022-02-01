@@ -22,6 +22,11 @@ The task in this phase is to design a mockup page. The link to the sample mockup
 Todo this task, we are using a Responsive Web design which is discussed in the class. Initially, the images are resized and placed in the respective folders.
 
 Step 1&2: Added the respective links for Responsive Web design and Changed the Name and designation in the necessary fields.
+![ss7](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img11.png)
 
 Step 3&4: Added the images and links and Made changes to featured work
-
+![ss8](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img12.png)
+## Output:
+![ss9](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img13.png)
+![ss10](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img14.png)
+![ss11](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img15.png)
