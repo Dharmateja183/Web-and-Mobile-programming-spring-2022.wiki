@@ -29,4 +29,3 @@ Step 3&4: Added the images and links and Made changes to featured work
 ## Output:
 ![ss9](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img13.png)
 ![ss10](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img14.png)
-![ss11](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP3/documentation/img15.png)
