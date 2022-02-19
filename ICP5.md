@@ -1,8 +1,5 @@
 ## Name:
 Dharma Teja
-## Class ID:
-
-## Student ID:
 
 # In Class Programming(ICP):
 ## To-do application:
@@ -21,3 +18,14 @@ For the To-do application we need to specify the task to be accomplished and the
 In the countdown timer task user enters a specific date and then using the date function of the javascript we calculate the difference between user specified date and today's date and split the difference between these two days into days,hours,minutes and seconds.
 
 The todos.html file contains the html for both the application and todos.css contains the css. todos.ts is the typescrpt file which describes the behavior of the application. It contains functions for the operations performed in the application such as: savetimer, savetodo, removetodo, toogletodocomplete, getcountdown.
+
+## Todo application:
+![ss1](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP5/Documentation/HTML%20code1.png)
+![ss2](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP5/Documentation/HTML%20Code2.png)
+## Event counter:
+![ss1](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP5/Documentation/ts%20code1.png)
+![ss2](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP5/Documentation/ts%20code2.png)
+## Output:
+![ss1](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP5/Documentation/output%201.png)
+![ss2](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP5/Documentation/output%202.png)
+![ss3](https://github.com/Dharmateja183/Web-and-Mobile-programming-spring-2022/blob/main/Webpart/ICP5/Documentation/output%203.png)
